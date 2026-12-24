@@ -330,3 +330,5 @@ tr:last-child td{border-bottom:0}
 .sub-intro{margin:0 0 18px;color:var(--text);max-width:52em}
 .hero-fig .fig.fit img,.hero-fig .fig.small img{max-height:560px}
 .hero-fig .stats{margin-top:32px}
+/* three-picture rows stay on one line on tablets and small windows, so no picture is left alone */
+@media (min-width:641px) and (max-width:960px){.figrow.n3{grid-template-columns:repeat(3,1fr);gap:16px;--rh:clamp(170px,27vw,260px)}}
