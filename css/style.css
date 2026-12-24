@@ -320,3 +320,13 @@ tr:last-child td{border-bottom:0}
 .ss:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
 .ss-img img{height:340px;max-height:none}
 @media (max-width:760px){.ss:nth-child(even){grid-template-columns:1fr}.ss-img img{height:auto}}
+/* newcomer flow (2026-12-24) */
+.steps.s3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.steps.s4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:960px){.steps.s3,.steps.s4{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps.s3,.steps.s4{grid-template-columns:1fr}}
+.proc-intro{max-width:46em;margin:18px 0 0;font-size:1.15rem;color:var(--ink)}
+.proc+.block{padding-top:40px}
+.sub-intro{margin:0 0 18px;color:var(--text);max-width:52em}
+.hero-fig .fig.fit img,.hero-fig .fig.small img{max-height:560px}
+.hero-fig .stats{margin-top:32px}
