@@ -75,7 +75,6 @@ em{font-style:italic;color:var(--em,var(--accent))}
 .lede{font-size:1.12rem;color:var(--muted);max-width:36em;margin:0}
 .hero-art{width:100%;max-width:400px;justify-self:end;fill:none;stroke:var(--accent);stroke-width:1.2;opacity:.85}
 .hero-art .spin{transform-origin:200px 200px;animation:spin 90s linear infinite}
-.hero-art .cl path{stroke:var(--muted);stroke-dasharray:14 5 3 5;stroke-width:.8;opacity:.6}
 .hero-art .dim path{stroke:var(--muted);stroke-width:.8;opacity:.7}
 .hero-art text{fill:var(--muted);stroke:none;font:500 11px var(--mono);letter-spacing:.12em;text-anchor:middle}
 @keyframes spin{to{transform:rotate(360deg)}}
