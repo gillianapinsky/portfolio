@@ -357,3 +357,9 @@ tr:last-child td{border-bottom:0}
 [data-theme="elegance"] .kicker i{background:#c84b31;box-shadow:0 0 0 4px rgba(217,191,119,.45)}
 [data-theme="elegance"] .hero-art{stroke:#c84b31}
 .note a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+/* six-stage build sequence (Haptic Feedback Insole) */
+.figrow.n6{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;--rh:clamp(300px,33vw,400px)}
+@media (max-width:960px){.figrow.n6{grid-template-columns:repeat(3,minmax(0,1fr));--rh:clamp(340px,66vw,560px)}}
+@media (max-width:640px){.figrow.n6{grid-template-columns:repeat(2,minmax(0,1fr))}.figrow.n6:not(.loops) .frame{height:auto}}
+.legend.l4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:960px){.legend.l4{grid-template-columns:1fr 1fr}}
