@@ -124,6 +124,12 @@ em{font-style:italic;color:var(--em,var(--accent))}
 .card:first-child .thumb{aspect-ratio:4/3}
 .card:first-child .card-body{justify-content:center;padding:44px}
 .card:first-child h3{font-size:2.8rem}
+/* An even number of cards leaves one alone in the last row: let it span the row. */
+@media(min-width:961px){
+  .card:last-child:nth-child(even){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+  .card:last-child:nth-child(even) .card-body{justify-content:center}
+  .card:last-child:nth-child(even) .more{margin-top:0}
+}
 
 /* experience */
 .xp{border-top:1px solid var(--line)}
