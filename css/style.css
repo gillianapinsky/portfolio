@@ -429,3 +429,6 @@ tr:last-child td{border-bottom:0}
   .proof a{padding-top:26px;padding-bottom:28px}
   .proof span{font-size:.95rem}
 }
+
+/* FDM printing row on the home page (2026-12-31): the insole is long, so its column is wider and the whole outline shows */
+@media (min-width:961px){.figrow.prints{grid-template-columns:1fr 1fr 2.05fr 1fr;--rh:clamp(180px,17vw,225px)}}
