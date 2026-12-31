@@ -10,7 +10,7 @@
 <meta property="og:image" content="assets/float-goat/cover-build-slate-teal.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%232c3e50'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23ecf0f1' font-family='Georgia' font-style='italic'>gp</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=1798735501">
+<link rel="stylesheet" href="css/style.css?v=1798735597">
 </head>
 <body>
 <header class="hdr"><div class="wrap">
@@ -36,7 +36,7 @@
 <div class="about-text rv">
 <div class="label">About me</div>
 <h2 class="h2">Design for <em>manufacturing</em></h2>
-<p>I am pursuing an M.S. in Mechanical Engineering at Boston University, following a B.S. in Engineering from Wake Forest University. My current coursework covers additive manufacturing, design for manufacturing and medical robotics.</p>
+<p>I am pursuing an M.S. in Mechanical Engineering at Boston University, following a B.S. in Engineering from Wake Forest University. My graduate coursework includes additive manufacturing, design for manufacturing and medical robotics.</p>
 <p>In addition to design work, I performed regulated additive manufacturing of patient-specific medical devices at Ricoh 3D for Healthcare and managed the Wake Forest University engineering laboratory and Innovation Studio, where I trained students in equipment operation. This fabrication experience informs my design approach, which prioritizes manufacturability, assembly and serviceability.</p>
 <p><b>Leadership:</b> President, Society of Women Engineers &middot; Professional Development Chair, Theta Tau.</p>
 </div>
@@ -111,10 +111,10 @@
 
 </main>
 <footer class="ftr"><div class="wrap">
-  <div>&copy; 2026 <em>Gillian Pinsky</em></div>
+  <div>&copy; <span class="yr">2026</span> <em>Gillian Pinsky</em></div>
   <div class="links"><a href="mailto:gillianapinsky@gmail.com">Email</a><a href="https://www.linkedin.com/in/gillian-pinsky-1a576a236/">LinkedIn</a><a href="files/Gillian-Pinsky-Resume.pdf">Resume</a><a href="#top">Back to top &uarr;</a></div>
 </div></footer>
-<script>(function(){var h=document.querySelector('.hdr');function f(){h.classList.toggle('scrolled',scrollY>20)}addEventListener('scroll',f,{passive:true});f();
+<script>document.querySelector('.yr').textContent=new Date().getFullYear();(function(){var h=document.querySelector('.hdr');function f(){h.classList.toggle('scrolled',scrollY>20)}addEventListener('scroll',f,{passive:true});f();
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var els=document.querySelectorAll('.rv');els.forEach(function(e){e.classList.add('rv-on')});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})})();</script>
